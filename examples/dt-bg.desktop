@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=dt-bg
+Comment=Restore the dt-bg wallpaper painters from the saved settings
+Exec=sh -c "sleep 8; exec dtbg apply"
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
