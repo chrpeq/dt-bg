@@ -1,0 +1,7 @@
+# build output
+/dt-bg
+/tests/xprobe
+*.o
+# runtime data, if DTBG_CACHE or DTBG_STATE point into the tree
+*.rgb8
+painter.log
